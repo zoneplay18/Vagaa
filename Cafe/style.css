@@ -1,0 +1,186 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #FFFBF5;
+}
+
+header {
+    color: #2B1D14;
+    background-color: #ffffff;
+    width: 100%;
+    height: 100%;
+    padding: 15px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header > nav {
+    display: flex;
+}
+
+
+ul {
+    display: flex;
+    align-items: center;
+    text-decoration: none;
+    list-style: none;
+    flex-wrap: wrap;
+    gap: 20px;
+    margin: 10px;
+}
+
+li > a {
+    font-size: 20px;
+    text-decoration: none;
+    color: inherit;
+}
+button {
+    color: #ffffff;
+    background-color: #6F4226;
+    cursor: pointer;
+    width: 90px;
+    border-radius: 20px;
+    border-style: none;
+}
+
+#Cardapio {
+    font-size: 18px;
+    width: 130px;
+    height: 40px;
+}
+main {
+    display: grid;
+    width: 100%;
+    margin: auto;
+    padding: 10px 10px;
+    
+}
+article {
+    display: grid;
+    gap: 10px;
+    max-width: 100%;
+    height: 500px;
+    padding: 10px 10px;
+    align-items: center;
+    justify-content: left;
+    grid-template-columns: 1fr 1fr;
+}
+
+.produto-info {
+    display: flex;
+    width: 100%;
+    flex-direction: column;
+    align-items: start;
+    gap: 10px;
+}
+.produto-info > p {
+    font-size: 20px;
+    margin-bottom: 5px;
+}
+.produto-info > h2 {
+    color: #2B1D14;
+}
+#TD {
+    color: #ab8b69;
+}
+
+
+article > div > h2{
+    font-size: 50px;
+}
+
+figure{
+    background-color: #F3E6D8;
+    height: 260px;
+    border: #F3E6D8;
+    border-radius: 14px;
+    border-style: solid;
+    display: grid;
+    justify-items: center;
+    align-items: center;
+}
+
+aside {
+    display: flex;
+    justify-content: space-between;
+    
+}
+
+aside > div {
+    border: #E8DBCC;
+    height: 200px;
+    width: 500px;
+    border-style: solid;
+    border-radius: 15px;
+}
+aside > div .preco {
+    display: flex;
+    justify-content: right;
+    padding-right: 15px;
+    padding-top: 10px;
+}
+
+aside > div .cafe {
+    gap: 100px;
+    margin: 10px;
+    font-size: 23px;
+    padding-left: 6px;
+}
+
+
+aside > div #quadrado {
+    border-radius: 100px;
+    margin-left: 15px;
+    width: 80px;
+    height: 80px;
+    background-color: #F3E6D8;
+}
+
+footer {
+    text-align: center;
+    margin-top: auto;
+    width: 100%;
+    background-color: #2B1D14;
+    padding: 20px;
+    color: #ffffff;
+}
+
+@media (max-width: 600px) {
+   body {
+        width: 100%;
+        margin: auto;
+    }
+    header {
+        font-size: 10px;
+    }
+
+    li > a {
+        display: flex;
+        font-size: small;
+    }
+
+    nav > button {
+        height: 30px;
+        width: 55px;
+    }
+
+    aside {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+
+    article {
+        display: flex;
+        flex-direction: column;
+    }
+}
