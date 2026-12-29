@@ -60,11 +60,14 @@
     </aside>
 
     <footer>
-        <label for="email">
-            Receber novidades
-            <input type="email" id="email" name="email" placeholder="Digite seu Email">
-        </label>
-        <input type="button" value="Enviar" id="Enviar">
+        <form id="form" action="/" method="GET" novalidate>
+            <label for="email">
+                Receber novidades
+                <input type="email" id="email" name="email" placeholder="Digite seu Email" required>
+                <span id="email_error" style="color: red;"></span>
+            </label>
+            <input type="submit" value="Enviar" id="Enviar">
+        </form>
         <p>Café Aroma - feito com HTML e CSS</p>
     </footer>
 

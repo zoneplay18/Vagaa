@@ -185,6 +185,11 @@ label {
     padding: 6px;
 }
 
+#email_error {
+    display: block;
+    margin-top: 15px;
+}
+
 #Enviar {
     color: #ffffff;
     background-color: #6F4226;
