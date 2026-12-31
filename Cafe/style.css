@@ -75,6 +75,9 @@ article {
     grid-template-columns: 1fr 1fr;
 }
 
+
+
+
 .produto-info {
     display: flex;
     width: 100%;
@@ -90,7 +93,7 @@ article {
     color: #2B1D14;
 }
 #TD {
-    color: #ab8b69;
+    color: #6F4226;
 }
 
 
@@ -129,6 +132,9 @@ aside > div .preco {
     padding-top: 10px;
 }
 
+.preco > p {
+    font-size: 150px;
+}
 aside > div .cafe {
     gap: 100px;
     margin: 10px;
@@ -152,6 +158,30 @@ footer {
     background-color: #2B1D14;
     padding: 20px;
     color: #ffffff;
+    gap: 20px;
+}
+
+label {
+    display: block;
+    margin: 20px;
+    font-size: 20px;
+}
+
+#email {
+    border-radius: 5px;
+    font-size: 15px;
+
+}
+
+#Enviar {
+    color: #ffffff;
+    background-color: #6F4226;
+    cursor: pointer;
+    width: 90px;
+    height: 30px;
+    border-radius: 20px;
+    border-style: none;
+    margin-bottom: 10px;
 }
 
 @media (max-width: 600px) {
