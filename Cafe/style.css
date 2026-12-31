@@ -16,22 +16,24 @@ header {
     color: #2B1D14;
     background-color: #ffffff;
     width: 100%;
-    height: 100%;
     padding: 15px;
     display: flex;
     justify-content: space-between;
     align-items: center;
+    gap: 20px;
 }
 
 header > nav {
     display: flex;
+    align-items: center;
+    gap: 15px;
+    flex-wrap: wrap;
+    justify-content: flex-end;
 }
-
 
 ul {
     display: flex;
     align-items: center;
-    text-decoration: none;
     list-style: none;
     flex-wrap: wrap;
     gap: 20px;
@@ -43,13 +45,19 @@ li > a {
     text-decoration: none;
     color: inherit;
 }
+
 button {
     color: #ffffff;
     background-color: #6F4226;
     cursor: pointer;
     width: 90px;
+    min-height: 40px;
     border-radius: 20px;
     border-style: none;
+}
+
+#valor {
+    white-space: nowrap;
 }
 
 #Cardapio {
@@ -57,19 +65,20 @@ button {
     width: 130px;
     height: 40px;
 }
+
 main {
     display: grid;
     width: 100%;
     margin: auto;
-    padding: 10px 10px;
-    
+    padding: 10px;
 }
+
 article {
     display: grid;
     gap: 10px;
     max-width: 100%;
-    height: 500px;
-    padding: 10px 10px;
+    min-height: 500px;
+    padding: 10px;
     align-items: center;
     justify-content: left;
     grid-template-columns: 1fr 1fr;
@@ -85,23 +94,25 @@ article {
     align-items: start;
     gap: 10px;
 }
+
 .produto-info > p {
     font-size: 20px;
     margin-bottom: 5px;
 }
+
 .produto-info > h2 {
     color: #2B1D14;
 }
+
 #TD {
     color: #6F4226;
 }
 
-
-article > div > h2{
+article > div > h2 {
     font-size: 50px;
 }
 
-figure{
+figure {
     background-color: #F3E6D8;
     height: 260px;
     border: #F3E6D8;
@@ -115,40 +126,48 @@ figure{
 aside {
     display: flex;
     justify-content: space-between;
-    
+    gap: 20px;
+    padding: 0 10px 20px;
 }
 
 aside > div {
     border: #E8DBCC;
-    height: 200px;
+    min-height: 200px;
     width: 500px;
     border-style: solid;
     border-radius: 15px;
+    background-color: #ffffff;
 }
+
 aside > div .preco {
     display: flex;
     justify-content: right;
     padding-right: 15px;
     padding-top: 10px;
+    font-size: 20px;
 }
 
 .preco > p {
     font-size: 150px;
 }
 aside > div .cafe {
-    gap: 100px;
     margin: 10px;
     font-size: 23px;
     padding-left: 6px;
 }
 
-
-aside > div #quadrado {
+aside > div .quadrado {
     border-radius: 100px;
     margin-left: 15px;
     width: 80px;
     height: 80px;
     background-color: #F3E6D8;
+}
+
+.btn {
+    min-height: 32px;
+    margin: 0 0 15px 15px;
+    padding: 6px 0;
 }
 
 footer {
@@ -184,13 +203,56 @@ label {
     margin-bottom: 10px;
 }
 
+label {
+    display: block;
+    margin: 20px;
+    font-size: 20px;
+}
+
+#email {
+    border-radius: 5px;
+    font-size: 15px;
+    padding: 6px;
+}
+
+#email_error {
+    display: block;
+    margin-top: 15px;
+}
+
+#Enviar {
+    color: #ffffff;
+    background-color: #6F4226;
+    cursor: pointer;
+    width: 90px;
+    height: 30px;
+    border-radius: 20px;
+    border-style: none;
+    margin-bottom: 15px;
+}
+
+:focus-visible {
+    outline: 3px solid #6F4226;
+    outline-offset: 3px;
+}
+
+footer :focus-visible {
+    outline-color: #ffffff;
+}
+
 @media (max-width: 600px) {
-   body {
+    body {
         width: 100%;
         margin: auto;
     }
+
     header {
         font-size: 10px;
+        flex-wrap: wrap;
+    }
+
+    header > nav {
+        justify-content: flex-start;
     }
 
     li > a {
@@ -209,8 +271,13 @@ label {
         align-items: center;
     }
 
+    aside > div {
+        width: 100%;
+    }
+
     article {
         display: flex;
         flex-direction: column;
+        min-height: auto;
     }
 }
