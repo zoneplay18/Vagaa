@@ -240,6 +240,24 @@ footer :focus-visible {
     outline-color: #ffffff;
 }
 
+#cardapio-api {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 16px;
+}
+
+.cafe-api {
+  background: #fff;
+  border: 1px solid #e8dbcc;
+  border-radius: 16px;
+  padding: 16px;
+  display: block;
+  min-height: unset;
+  height: auto;
+  align-items: initial;
+  justify-content: initial;
+}
+
 @media (max-width: 600px) {
     body {
         width: 100%;

@@ -4,6 +4,7 @@ const apagar = document.querySelector('.btn-limpar')
 const email = document.getElementById('email')
 const email_error = document.getElementById('email_error')
 const form = document.getElementById('form')
+const cardapio = document.querySelector('#cardapio-api')
 
 let contador = 0; // Fica fora do loop para não zerar a cada clique
 
@@ -70,3 +71,20 @@ const somadosprecos = cafe.reduce((acc, item) => {
 }, 0)
 
 console.log(somadosprecos)
+
+async function chamarApi() {
+  try {
+  const resposta = await fetch('https://api.sampleapis.com/coffee/hot')
+  const cafes = await resposta.json()
+  const primeiros = cafes.slice(0, 6)
+  const cafeses = primeiros.map((cafe) => `<article class="cafe-api"><h3>${cafe.title}</h3><p>${cafe.ingredients.join(', ')}</p></article>`)
+  console.log(cafeses)
+  cardapio.innerHTML = cafeses.join('')
+  } catch (error) {
+    cardapio.innerHTML = '<p>Não foi possível carregar o cardápio agora. Tente de novo mais tarde.</p>'
+    console.log(error)
+  }
+}
+
+chamarApi()
+
