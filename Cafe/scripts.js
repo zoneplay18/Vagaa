@@ -5,6 +5,9 @@ const email = document.getElementById('email')
 const email_error = document.getElementById('email_error')
 const form = document.getElementById('form')
 const cardapio = document.querySelector('#cardapio-api')
+const favorito_input = document.querySelector('#favorito-input')
+const btn_favorito = document.querySelector('#btn-favorito')
+const lista_favorito = document.querySelector('#lista-favorito')
 
 let contador = 0; // Fica fora do loop para não zerar a cada clique
 
@@ -88,3 +91,27 @@ async function chamarApi() {
 
 chamarApi()
 
+let favoritos = []
+
+const getFavoritos = localStorage.getItem("favoritos")
+
+const favoritosoOBJ = JSON.parse(getFavoritos)
+
+favoritos = favoritosoOBJ || []
+
+console.log(favoritosoOBJ)
+
+btn_favorito.addEventListener('click', (e) => {
+  const texto = favorito_input.value.trim()
+  if(texto === '') {
+    return
+  }
+  favoritos.push(texto);
+  localStorage.setItem("favoritos", JSON.stringify(favoritos));
+  
+  console.log(favoritos)
+
+
+  favorito_input.value=""
+    
+})
