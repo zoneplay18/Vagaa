@@ -108,10 +108,18 @@ btn_favorito.addEventListener('click', (e) => {
   }
   favoritos.push(texto);
   localStorage.setItem("favoritos", JSON.stringify(favoritos));
-  
+  mostrarLista()  
   console.log(favoritos)
 
 
   favorito_input.value=""
     
 })
+
+
+function mostrarLista() {
+  const lista = favoritos.map((cafes) => `<li> ${cafes}</li>`)
+  lista_favorito.innerHTML = lista.join('') 
+}
+
+mostrarLista()
